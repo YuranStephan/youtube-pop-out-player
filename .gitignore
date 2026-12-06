@@ -1,0 +1,13 @@
+# Packaged builds
+*.zip
+*.xpi
+*.crx
+*.pem
+web-ext-artifacts/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+node_modules/
