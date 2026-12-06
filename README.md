@@ -2,9 +2,6 @@
 
 **A Chrome extension that pops any YouTube video into a floating, always-on-top window with real controls: ±10 s skip, speed up to 3×, volume, a seek bar and keyboard shortcuts.** Built for podcasts, lectures and long videos you listen to while you work.
 
-<p align="center">
-  <img src="docs/demo.gif" alt="The floating player: skip 10 seconds, open the speed menu, pick 1.5×, preview a time on the seek bar and pause" width="560">
-</p>
 
 It uses the browser's **Document Picture-in-Picture** API (the same technology Google Meet uses for its floating window), so unlike the standard picture-in-picture you get a full custom player, not just a bare video.
 
