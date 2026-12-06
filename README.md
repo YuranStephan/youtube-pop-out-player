@@ -1,4 +1,4 @@
-# YouTube Pop-Out Player Pro
+# Pop-Out Player for YouTube
 
 **A Chrome extension that pops any YouTube video into a floating, always-on-top window with real controls: ±10 s skip, speed up to 3×, volume, a seek bar and keyboard shortcuts.** Built for podcasts, lectures and long videos you listen to while you work.
 
@@ -42,16 +42,16 @@ You can change `Alt` + `P` at `chrome://extensions/shortcuts`.
 1. Download this repository (**Code → Download ZIP**) and unzip it, or `git clone` it.
 2. Open `chrome://extensions` (or `edge://extensions`).
 3. Turn on **Developer mode**.
-4. Click **Load unpacked** and select the [`yt-pip`](yt-pip) folder.
+4. Click **Load unpacked** and select the [`extension`](extension) folder.
 5. Open a YouTube video and click the extension icon, the new button in the player bar, or press `Alt` + `P`.
 
 ## How it works
 
 | File | Role |
 | --- | --- |
-| [`yt-pip/content.js`](yt-pip/content.js) | Builds the pop-out player, its controls and the in-page button |
-| [`yt-pip/background.js`](yt-pip/background.js) | Toolbar button and `Alt` + `P`; falls back to standard PiP outside YouTube |
-| [`yt-pip/auto-pip.js`](yt-pip/auto-pip.js) | Registers the media-session handler that enables auto pop-out on tab switch |
+| [`extension/content.js`](extension/content.js) | Builds the pop-out player, its controls and the in-page button |
+| [`extension/background.js`](extension/background.js) | Toolbar button and `Alt` + `P`; falls back to standard PiP outside YouTube |
+| [`extension/auto-pip.js`](extension/auto-pip.js) | Registers the media-session handler that enables auto pop-out on tab switch |
 
 Plain JavaScript, Manifest V3, no dependencies and no build step.
 

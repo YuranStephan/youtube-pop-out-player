@@ -1,4 +1,4 @@
-// YouTube Pop-Out Player Pro
+// Pop-Out Player for YouTube
 // Opens the video in a floating always-on-top window (Document Picture-in-Picture,
 // the same tech Google Meet uses) with custom controls: ±10s, speed, volume,
 // a scrubbable progress bar, ad skip, and keyboard shortcuts.
