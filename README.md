@@ -47,6 +47,10 @@ You can change `Alt` + `P` at `chrome://extensions/shortcuts`.
 | --- | --- |
 | ![Floating player with title, ±10 s buttons, seek bar and speed menu](docs/player-speed-menu.png) | ![YouTube's player bar with the pop-out button circled](docs/youtube-button.png) |
 
+**In real use:** the video keeps playing in the corner while you work in another tab or app.
+
+![The pop-out player floating over a GitHub page in another tab](docs/in-use-over-github.png)
+
 ## Install
 
 1. Download this repository (**Code → Download ZIP**) and unzip it, or `git clone` it.
