@@ -57,6 +57,8 @@ Plain JavaScript, Manifest V3, no dependencies and no build step.
 
 ## Privacy
 
+Full policy: [PRIVACY.md](PRIVACY.md).
+
 The extension collects nothing and makes no network requests. It stores only your preferred playback speed and window size, locally in the browser (`chrome.storage.local`).
 
 Permissions: `activeTab` and `scripting` (to open the player in the current tab), `storage` (for the two preferences above).
@@ -64,6 +66,15 @@ Permissions: `activeTab` and `scripting` (to open the player in the current tab)
 ## Contributing
 
 Issues and pull requests are welcome. If YouTube changes its page and something stops working, please open an issue with the browser version and what you saw.
+
+## Author
+
+Made by **Yuran Stefan Magodine** in Mozambique.
+
+- GitHub: [@YuranStephan](https://github.com/YuranStephan)
+- LinkedIn: [Yuran Stefan Magodine](https://www.linkedin.com/in/yuranstefan)
+
+If this extension saves you time, a ⭐ on the repository helps other people find it.
 
 ## License
 
