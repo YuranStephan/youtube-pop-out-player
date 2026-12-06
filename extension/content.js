@@ -535,8 +535,9 @@ html,body{height:100%;background:#000;overflow:hidden;color:#fff;
     ic.style.fill = "#fff";
     b.append(ic);
     b.addEventListener("click", (e) => { e.stopPropagation(); toggle().catch((err) => console.warn("PiP:", err)); });
+    // Fullscreen may sit inside a nested group (.ytp-right-controls-right), so insert next to it.
     const fs = controls.querySelector(".ytp-fullscreen-button");
-    if (fs) controls.insertBefore(b, fs); else controls.append(b);
+    if (fs) fs.parentNode.insertBefore(b, fs); else controls.append(b);
   }
   ensureButton();
   setInterval(ensureButton, 1000);
